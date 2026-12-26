@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "Santa's Warm-Up Dasher, Stretched Since June"
+LINE = "Santa's Bench Dasher, Stretched Since June"
 
 assert 1 <= len(LINE) <= 160, f"line length {len(LINE)} out of range"
 assert not LINE.startswith('"') and not LINE.endswith('"'), "no quoting whole line"
